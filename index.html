@@ -119,6 +119,13 @@ section{padding-block:56px}
 .ph figcaption{font-size:13px;line-height:1.35;color:var(--ink);background:var(--surface);padding:6px 9px;border-radius:8px}
 .ph figcaption b{display:block;font-family:var(--display);font-size:14px}
 
+.photo{margin:0;position:relative;aspect-ratio:4/3;max-width:100%;border-radius:12px;overflow:hidden;background:#000}
+.photo img,.photo video{width:100%;height:100%;object-fit:cover;display:block}
+.photo video{object-fit:contain}
+.photo figcaption{position:absolute;left:10px;bottom:10px;right:10px;font-size:13px;line-height:1.35;color:var(--ink);background:var(--surface);padding:6px 9px;border-radius:8px;pointer-events:none;width:fit-content;max-width:calc(100% - 20px)}
+.photo figcaption b{display:block;font-family:var(--display);font-size:14px}
+.photo:has(video) figcaption{bottom:auto;top:10px}
+
 /* Follow */
 .follow{display:flex;flex-wrap:wrap;gap:12px}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font:600 15px var(--display);color:var(--ink)}
@@ -243,12 +250,15 @@ footer .wrap{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:ce
           <h2>Trecchina</h2>
           <p>A small municipality of about 2,000 inhabitants in Basilicata, Southern Italy. As project coordinator, the Comune di Trecchina leads the partnership, manages reporting and will host the second transnational meeting in July 2027.</p>
         </div>
-        <div class="role"><h3>Local activities</h3><ul><li>First local conference and participatory workshops, 3 December 2026</li><li>Local needs assessment with residents and associations</li><li>Host of A5 mobility, late July 2027</li></ul></div>
+        <div class="role"><h3>Local activities</h3><ul><li>First local conference and participatory workshops held on 3 December 2026</li><li>Local needs assessment with residents and associations</li><li>Host of A5 mobility, late July 2027</li></ul></div>
       </div>
       <div class="gallery">
-        <figure class="ph"><figcaption><b>Local conference</b>3 Dec 2026 · photos coming soon</figcaption></figure>
-        <figure class="ph"><figcaption><b>Participatory workshops</b>Photos coming soon</figcaption></figure>
-        <figure class="ph"><figcaption><b>Learning Lab</b>Spring 2027</figcaption></figure>
+        <figure class="photo"><img src="media/italy/2026-12-03_trecchina_conference.jpg" alt="Partners presenting STEP4COMMUNITY at the local conference in Trecchina" loading="lazy"><figcaption><b>Local conference</b>3 Dec 2026 · Trecchina</figcaption></figure>
+        <figure class="photo"><img src="media/italy/2026-12-03_trecchina_audience.jpg" alt="Residents attending the STEP4COMMUNITY conference" loading="lazy"><figcaption><b>Residents and stakeholders</b>3 Dec 2026</figcaption></figure>
+        <figure class="photo"><img src="media/italy/2026-12-03_trecchina_workshop_1.jpg" alt="Participants discussing ideas with cards in a workshop" loading="lazy"><figcaption><b>Participatory workshop</b>Sharing ideas with cards</figcaption></figure>
+        <figure class="photo"><img src="media/italy/2026-12-03_trecchina_workshop_2.jpg" alt="A participant writing on a workshop card" loading="lazy" style="object-position:50% 40%"><figcaption><b>Skills exchange</b>Co-design cards</figcaption></figure>
+        <figure class="photo"><img src="media/italy/2026-12-03_trecchina_team.jpg" alt="The Italian project team next to the STEP4COMMUNITY roll-up" loading="lazy" style="object-position:50% 30%"><figcaption><b>The Trecchina team</b>3 Dec 2026</figcaption></figure>
+        <figure class="photo"><video src="media/italy/2026-12-03_trecchina_video.mp4" poster="media/italy/2026-12-03_trecchina_video_poster.jpg" controls muted playsinline preload="none" aria-label="Short video from the Trecchina event"></video><figcaption><b>Video</b>Moments from the event</figcaption></figure>
       </div>
     </div>
   </section>
